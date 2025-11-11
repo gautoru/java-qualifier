@@ -1,0 +1,5 @@
+com\bajajfinserv\qualifier\dto\WebhookRequest.class
+com\bajajfinserv\qualifier\JavaQualifierApplication.class
+com\bajajfinserv\qualifier\dto\SolutionRequest.class
+com\bajajfinserv\qualifier\dto\WebhookResponse.class
+com\bajajfinserv\qualifier\runner\StartupRunner.class
